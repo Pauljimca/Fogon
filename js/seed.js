@@ -9,6 +9,70 @@
 window.SEED_REMOVE = ['seed-fluffy-pancakes'];
 window.SEED_RECIPES = [
   {
+    id: 'seed-bakes', rev: 1, lang: 'es', title: 'Bakes', servings: null,
+    items: [
+      { n: 'harina', g: 500, tsp: 2.6, sb: 1 },
+      { n: 'polvo de hornear', g: 9, tsp: 4.6 },
+      { n: 'azúcar', g: 15, tsp: 4.2 },
+      { n: 'sal', g: 5, tsp: 6 },
+      { n: 'mantequilla', g: 25, tsp: 4.7 },
+      { n: 'leche en polvo', g: 40, tsp: 2 },
+      { n: 'agua', t: 'la necesaria para mezclar la masa' }
+    ],
+    steps: [],
+    notes: 'Mantequilla: la receta dice "20 o 30 g"; puse 25 g. Ajústala a tu gusto.',
+    check: [
+      'Agregar los pasos (amasado, formado y cocción: ¿fritos o al horno?).',
+      '¿Cuántos bakes salen? Ponlo en Porciones.'
+    ]
+  },
+  {
+    id: 'seed-fish-balls', rev: 1, lang: 'es', title: 'Fish balls', servings: null,
+    items: [
+      { n: 'pescado', g: 907.2, sb: 1 },
+      { s: 'Licuado' },
+      { n: 'pimentón', t: '¿cantidad?' },
+      { n: 'cebolla', t: '¿cantidad?' },
+      { n: 'ajo', t: '¿cantidad?' },
+      { n: 'cúrcuma', t: '¿cantidad?' },
+      { s: 'Para la mezcla' },
+      { n: 'leche en polvo', t: '¿cantidad?' },
+      { n: 'harina de avena o miga de pan', t: '¿cantidad?' },
+      { n: 'sazonador, o sal y pimienta', t: 'al gusto' }
+    ],
+    steps: [
+      'Haz un licuado con el pimentón, la cebolla, el ajo y la cúrcuma.',
+      'Agrega la leche en polvo.',
+      'Agrega la harina de avena o la miga de pan.',
+      'Agrega el sazonador, o sal y pimienta.'
+    ],
+    notes: 'Pescado: 2 libras ≈ 907 g.',
+    check: [
+      'Aparte del pescado, ningún ingrediente tiene cantidad. ¿Los pones al gusto, o quieres pesarlos la próxima vez que las hagas?',
+      'Faltan pasos: ¿el pescado va crudo o cocido, cómo se mezcla con el licuado, cómo se forman las bolitas y cómo se cocinan (fritas, al horno)?',
+      '¿Cuántas fish balls salen? Ponlo en Porciones.'
+    ]
+  },
+  {
+    id: 'seed-bammy', rev: 1, lang: 'es', title: 'Bammy', servings: null,
+    items: [
+      { n: 'yuca pelada y desvenada', g: 500, sb: 1 },
+      { n: 'sal', t: 'un poco' },
+      { n: 'aceite de coco', t: 'para el sartén' }
+    ],
+    steps: [
+      'Ralla la yuca en el rallador.',
+      'Escúrrela en una tela.',
+      'Una vez escurrida, suelta la masa y vuélvela harina.',
+      'En un bowl, agrega la harina y un poco de sal.',
+      'Hornea en un sartén caliente con aceite de coco, dorando por ambos lados.'
+    ],
+    notes: '',
+    check: [
+      '¿Cuántos bammies salen y de qué tamaño? Ponlo en Porciones.'
+    ]
+  },
+  {
     id: 'seed-birria-tacos', rev: 1, lang: 'en', title: 'Birria tacos', servings: null,
     items: [
       { s: 'Birria' },
