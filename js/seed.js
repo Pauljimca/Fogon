@@ -776,5 +776,32 @@ window.SEED_RECIPES = [
       'Pan size and servings?',
       'Add the batter steps.'
     ]
+  },
+  {
+    id: 'seed-sweet-chilli-sauce', rev: 1, lang: 'en', title: 'Sweet chilli sauce', servings: null,
+    items: [
+      { s: 'Sauce' },
+      { n: 'dried red chilli flakes (adjust to taste)', g: 13, tsp: 1.8 },
+      { n: 'white sugar', g: 100, tsp: 4.2, sb: 1 },
+      { n: 'water', g: 120, tsp: 4.9 },
+      { n: 'white vinegar', g: 121, tsp: 5 },
+      { n: 'minced garlic', g: 30, pc: [5, 'clove', 'cloves'] },
+      { n: 'salt (or to taste)', g: 6, tsp: 6 },
+      { s: 'Slurry' },
+      { n: 'cornstarch, potato starch or tapioca starch', g: 8, tsp: 2.7 },
+      { n: 'water', g: 30, tsp: 4.9 }
+    ],
+    steps: [
+      'In a saucepan, combine sugar, vinegar, garlic, salt, and chilli flakes.',
+      'Bring to a simmer over medium heat and stir until the sugar dissolves.',
+      'Simmer gently for 3-4 minutes to let the flavours infuse.',
+      'Mix the starch with the water. Stir in the cornstarch slurry and cook for another minute or two until the sauce thickens slightly.',
+      'Let it cool completely, then store it in a clean jar.'
+    ],
+    notes: 'From Khin\'s Kitchen. Sugar (100 g) and water and vinegar (120 ml each) were given by the recipe; vinegar 120 ml ≈ 121 g. The rest is converted from spoons, so it is an estimate: weigh it the first time. Chilli flakes: 2–3 tbsp ≈ 11–16 g (13 g is the middle). Minced garlic: 2 tbsp ≈ 30 g (≈ 6 cloves). Makes about 1 jar (300–350 ml). With fresh chillies instead: 80 g red chillies, blended with the garlic and water first.',
+    check: [
+      'The post was cut off at "Let it cool complet…". I finished the last step from Khin\'s website (cool completely, store in a clean jar). OK?',
+      'The water (120 g) isn\'t named in the first step. On her website it goes into the saucepan with the sugar and vinegar. Add it there?'
+    ]
   }
 ];
