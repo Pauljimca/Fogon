@@ -803,5 +803,41 @@ window.SEED_RECIPES = [
       'The post was cut off at "Let it cool complet…". I finished the last step from Khin\'s website (cool completely, store in a clean jar). OK?',
       'The water (120 g) isn\'t named in the first step. On her website it goes into the saucepan with the sugar and vinegar. Add it there?'
     ]
+  },
+  {
+    id: 'seed-florentine-lace-sandwich-cookies', rev: 1, lang: 'en', title: 'Florentine lace sandwich cookies', servings: null,
+    items: [
+      { s: 'Cookies' },
+      { n: 'almonds (blanched, skinless, slivers give best texture)', g: 162, tsp: 2.6, sb: 1 },
+      { n: 'unsalted butter', g: 113.5, tsp: 4.7 },
+      { n: 'light brown sugar, packed', g: 160, tsp: 4.4 },
+      { n: 'honey', g: 85, tsp: 7 },
+      { n: 'vanilla extract', g: 2.1, tsp: 4.2 },
+      { n: 'all-purpose flour', g: 24, tsp: 2.6 },
+      { s: 'Filling and topping' },
+      { n: 'semisweet chocolate (I use Ghirardelli Dark Chocolate Melting Wafers)', g: 170 },
+      { n: 'kosher salt', t: 'for sprinkling' }
+    ],
+    steps: [
+      '## Cookies',
+      'Preheat your oven to 175 °C.',
+      'Pulse the almonds in a food processor until they\'re very fine crumbs. This helps them spread into that gorgeous lacy texture.',
+      'Add the honey, brown sugar, and butter to a medium saucepan over medium-high heat. Whisk constantly until it comes to a boil, then pull it off the heat immediately.',
+      'Stir in the vanilla, then the flour, mixing well after each addition. Then fold in the almonds with a rubber spatula until it all comes together.',
+      'Scoop ½ tablespoon portions onto a baking sheet lined with a silicone mat, at least 3 inches (≈ 7.5 cm) apart. These spread A LOT, so give them room! A silicone mat bakes more evenly and reduces steam, but parchment works in a pinch.',
+      'Bake one sheet at a time on the center rack. This is important!',
+      'Bake 8 to 13 minutes. Mine took about 11, with a rotation halfway through, but it depends on your cookie size and your oven, so watch them closely.',
+      'You want golden brown, with edges slightly darker than the centers, and the bubbling should stop. Pull them too early, and they won\'t be crisp.',
+      '## Assemble',
+      'While the cookies cool, melt your chocolate. Once it\'s fully melted, let it sit 3 to 4 minutes to thicken a bit. You want it spreadable but not so thin that it runs through the holes in the cookies.',
+      'Gently lift the cookies off the mat. Spread chocolate on the flat side of one cookie, then top with a similar-sized cookie.',
+      'Sprinkle tops with a pinch of kosher salt.',
+      'Let the chocolate set 1 to 2 hours before serving. For an even better crunch, wait until the next day.'
+    ],
+    notes: 'Converted from cups and spoons, so the grams are estimates: weigh them the first time. Almonds: 1½ cups of slivered almonds ≈ 162 g (if you measure them already ground, 1½ cups ≈ 144 g). Chocolate: 1 cup of wafers or chips ≈ 170 g, weighed before melting. 350 °F → 175 °C. 3 inches ≈ 7.5 cm (added for reference). Portions of the mixture (½ tablespoon) stay as written.',
+    check: [
+      'The list says "ground almonds" but step 2 grinds them in a food processor. I used the weight of 1½ cups of slivered almonds (162 g). Is that how you\'ll buy them?',
+      'How many sandwich cookies does it make? Put it in Servings.'
+    ]
   }
 ];
