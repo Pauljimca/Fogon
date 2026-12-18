@@ -9,6 +9,29 @@
 window.SEED_REMOVE = ['seed-fluffy-pancakes'];
 window.SEED_RECIPES = [
   {
+    id: 'seed-french-lemon-cake', rev: 1, lang: 'en', title: 'French lemon cake', servings: null,
+    items: [
+      { n: 'whole lemons', g: 200, pc: [100, 'lemon', 'lemons'] },
+      { n: 'egg', g: 200, egg: 1 },
+      { n: 'almond flour', g: 192, tsp: 2, sb: 1 },
+      { n: 'honey', g: 255, tsp: 7 },
+      { n: 'vanilla', g: 4.2, tsp: 4.2 },
+      { n: 'baking powder', g: 4.6, tsp: 4.6 },
+      { n: 'warm honey, to brush', t: 'a little' }
+    ],
+    steps: [
+      'Boil the whole lemons for 1 hour, skin and all.',
+      'Cut them open and pull out the seeds.',
+      'Blend into a thick yellow paste, then mix in the eggs, almond flour, honey, vanilla and baking powder.',
+      'Pour into a lined loaf pan and bake at 175 °C for 55 minutes.',
+      'Brush warm honey on top.'
+    ],
+    notes: 'Soft, moist lemon cake with no wheat, no butter and no white sugar.\nConverted from cups and spoons (estimates): almond flour 2 cups ≈ 192 g, honey ¾ cup ≈ 255 g, vanilla 1 tsp ≈ 4 g, baking powder 1 tsp ≈ 5 g. Lemons ≈ 100 g each: go by the count.',
+    check: [
+      'How many slices does the loaf give? Set it as Servings.'
+    ]
+  },
+  {
     id: 'seed-bakes', rev: 1, lang: 'es', title: 'Bakes', servings: null,
     items: [
       { n: 'harina', g: 500, tsp: 2.6, sb: 1 },
