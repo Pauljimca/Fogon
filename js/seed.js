@@ -9,6 +9,83 @@
 window.SEED_REMOVE = ['seed-fluffy-pancakes'];
 window.SEED_RECIPES = [
   {
+    id: 'seed-dark-chocolate-basque-cheesecake', rev: 1, lang: 'es', title: 'Dark chocolate Basque cheesecake', servings: null,
+    items: [
+      { s: 'Húmedos' },
+      { n: 'chocolate oscuro (70% - 78%)', g: 150 },
+      { n: 'queso crema, temperatura ambiente', g: 200, pc: [200, 'barra', 'barras'], sb: 1 },
+      { n: 'queso mascarpone, temperatura ambiente', g: 350 },
+      { n: 'crema ácida', g: 80, tsp: 5 },
+      { n: 'azúcar de coco', g: 75, tsp: 4.2 },
+      { n: 'huevos, temperatura ambiente', g: 150, egg: 1 },
+      { n: 'yema', g: 18, pc: [18, 'yema', 'yemas'] },
+      { n: 'extracto de vainilla', g: 10, tsp: 4.2 },
+      { n: 'sal de mar', g: 3, tsp: 6 },
+      { s: 'Secos' },
+      { n: 'cocoa en polvo dutch processed', g: 16, tsp: 2.7 },
+      { n: 'maicena o almidón de tapioca', g: 7, tsp: 2.3 },
+      { n: 'polvo para hornear', g: 5, tsp: 5 },
+      { s: 'Ganache' },
+      { n: 'crema para batir', g: 150, tsp: 5 },
+      { n: 'chocolate amargo', g: 150 },
+      { s: 'Para servir' },
+      { n: 'frutos rojos', t: 'al gusto' },
+      { n: 'ralladura de naranja', t: 'al gusto' }
+    ],
+    steps: [
+      '## Cheesecake',
+      'Precalienta tu horno a 220 °C. Prepara un molde redondo para hornear y ponle doble papel pergamino, dándole al menos 7 cm de altura al molde.',
+      'Lleva a derretir tu chocolate a baño María y reserva.',
+      'En un tazón grande, combina el queso crema, mascarpone y crema ácida con el azúcar, hasta que esta se disuelva. Puedes usar batidora manual, eléctrica o batidor globo.',
+      'Agrega los huevos uno a uno, mezclando entre cada adición. Agrega la yema y mezcla. Agrega la vainilla y sal de mar y mezcla.',
+      'Vierte el chocolate derretido (que ya debe de estar a temperatura ambiente para no cocinar los huevos) y mezcla bien para incorporar.',
+      'Agrega la cocoa, maicena y polvo para hornear, cernidos para evitar grumos. Mezcla muy bien.',
+      'Transfiere la mezcla a tu molde y lleva a hornear por 35 a 40 minutos en la rejilla de en medio. Es normal que cuando esté listo tenga un aspecto como "quemadito" en la superficie, los bordes estén firmes y el centro tiemble.',
+      'Saca del horno y deja enfriar por completo. Lleva a refrigerar por un mínimo de dos horas antes de servir.',
+      '## Ganache',
+      'Para el ganache de chocolate, lleva la crema a hervir ligeramente y viértela sobre un tazón con el chocolate picado. Deja que el calor de la crema derrita el chocolate por un par de minutos y mezcla hasta tener una consistencia brillosa.',
+      '## Decorar',
+      'Cuando la tarta esté completamente fría, decórala con el ganache, los frutos rojos y la ralladura de naranja, y disfruta.'
+    ],
+    notes: 'GF | RSF: sin gluten y sin azúcar refinada, según la publicación.\nTodos los gramos vienen de la receta original. 425 °F = 220 °C.',
+    check: [
+      '¿De qué diámetro es el molde? La receta solo dice "redondo", con 7 cm de altura de papel.',
+      '¿Cuántas porciones salen? Ponlo en Porciones.'
+    ]
+  },
+  {
+    id: 'seed-english-muffins', rev: 1, lang: 'en', title: 'English muffins', servings: 12, servingsLabel: 'muffins',
+    items: [
+      { n: 'hot milk', g: 164.8, tsp: 5 },
+      { n: 'hot water', g: 160, tsp: 4.9 },
+      { n: 'butter, chopped small (don\'t use a chunk like I did)', g: 70, tsp: 4.7 },
+      { n: 'instant yeast', g: 7, tsp: 3.1 },
+      { n: 'sugar', g: 20, tsp: 4.2 },
+      { n: 'flour, bread or AP (min 12% protein)', g: 500, tsp: 2.6, sb: 1 },
+      { n: 'salt', g: 6, tsp: 6 },
+      { n: 'semolina or cornmeal', t: 'for the tray' }
+    ],
+    steps: [
+      '## Make the dough',
+      'Add hot milk and water to a bowl (I heat these together in a saucepan), add the chunks of butter to melt.',
+      'Once the mixture is lukewarm (about 38-40 °C) add the yeast and sugar and whisk.',
+      'Add the flour and salt and mix it till all the flour is combined. Cover for 10 min to soften the dough.',
+      'Take a spatula and fold the dough over itself, turning the bowl in between (10-20 times). Cover airtight and place in your warmest place for 1 hour.',
+      '## Shape',
+      'With floured hands pull away the dough from the edges, place on a lightly floured surface and use your hands to shape into a rectangle. Cut into 12 equalish size pieces.',
+      'Flatten each piece, fold it inwards, pinch sealed and roll into a ball. Flatten ball on both sides and then flatten again in a tray of semolina.',
+      'Repeat with all pieces and cover for 30-40 min.',
+      '## Cook',
+      'Preheat your frying pan on a medium heat for at least 5 min, and the lid for the last few minutes so it\'s also warm.',
+      'Turn it down to low medium before you put the muffins in (I kept mine on setting 3 the whole way through cooking). Place the muffins in and close the lid.',
+      'Check after 6 min but they should have about 8 min on each side. Test them by pressing in the sides: if it doesn\'t bounce back it\'s not cooked inside. You can keep flipping them every 3 min if they need longer.'
+    ],
+    notes: 'The post calls them "our Christmas morning breakfast".\nConverted: milk 160 ml ≈ 165 g, water 160 ml = 160 g, salt 1 tsp ≈ 6 g (an estimate: weigh it the first time). The other grams are from the recipe. Small typos and punctuation in the post were tidied.',
+    check: [
+      'The two screenshots meet between "Cover for 10 min to soften the dough" and "Take a spatula and fold the dough". Is any line missing there?'
+    ]
+  },
+  {
     id: 'seed-homemade-cream-cheese', rev: 1, lang: 'en', title: 'Homemade cream cheese', servings: null,
     items: [
       { n: 'whole milk', g: 2060, tsp: 5, sb: 1 },
