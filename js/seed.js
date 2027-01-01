@@ -9,6 +9,77 @@
 window.SEED_REMOVE = ['seed-fluffy-pancakes'];
 window.SEED_RECIPES = [
   {
+    id: 'seed-homemade-cream-cheese', rev: 1, lang: 'en', title: 'Homemade cream cheese', servings: null,
+    items: [
+      { n: 'whole milk', g: 2060, tsp: 5, sb: 1 },
+      { n: 'butter', g: 113.5, tsp: 4.7 },
+      { n: 'white vinegar', g: 15, tsp: 5 },
+      { n: 'lemon juice', g: 45, pc: [45, 'lemon', 'lemons'] },
+      { n: 'salt', g: 6, tsp: 6 },
+      { n: 'sugar', g: 4.2, tsp: 4.2 },
+      { n: 'cornstarch', g: 8, tsp: 2.7 }
+    ],
+    steps: [
+      'Save one small glass of the milk, cold ({182 g}). Bring the rest to a rolling boil.',
+      'Drop in the butter and turn the heat off. Hot milk spits, so the heat goes off before the blender goes in.',
+      'Blend until no butter floats on top.',
+      'Add the vinegar and the lemon and stir gently until it splits into white lumps and yellow water. Give it up to 5 minutes. If the water still looks milky, one more spoon of vinegar.',
+      'Strain it for 10 minutes. Don\'t squeeze, you want it soft.',
+      'Rinse the pot. Lumps back in with the salt and the sugar, and blend until smooth.',
+      'Stir the cornstarch into the cold glass of milk, pour it in, and stir on low heat until it falls off the spoon in one heavy ribbon.',
+      'Blend once more, let it stop steaming, and pour it into a clean tub with a lid. 2 hours in the fridge.'
+    ],
+    notes: 'Makes a good pound (≈ 454 g), the same as two bricks from the store. Keeps about 5 days in the fridge. It\'s cooked, not cultured, so it comes out softer and milder than store-bought.\nConverted from liters, cups and spoons, so the grams are estimates: weigh them the first time. Milk: 2 liters ≈ 2,060 g, including the cold glass saved in step 1 (¾ cup ≈ 182 g). Butter: 1 stick ≈ 114 g. Juice of 1 lemon ≈ 45 g.',
+    check: [
+      'The screenshot didn\'t show the title. I called it "Homemade cream cheese" from the description. OK?',
+      'The post says "1/2 gallon (2 liters)", but half a gallon is 1.9 liters (≈ 1,950 g). I used 2 liters. OK?'
+    ]
+  },
+  {
+    id: 'seed-mezcla-cafe-chocolate', rev: 1, lang: 'es', title: 'Mezcla casera de café y chocolate', servings: null,
+    items: [
+      { n: 'leche en polvo', g: 200, tsp: 2, sb: 1 },
+      { n: 'chocolate en polvo', g: 100, tsp: 2.1 },
+      { n: 'café soluble', g: 50, tsp: 1 },
+      { n: 'azúcar o endulzante para cocinar', g: 50, tsp: 4.2 },
+      { n: 'canela en polvo', g: 2.6, tsp: 2.6 },
+      { n: 'bicarbonato de sodio', g: 4.8, tsp: 4.8 }
+    ],
+    steps: [
+      '## Preparación',
+      'Coloca todos los ingredientes en una procesadora o licuadora completamente seca.',
+      'Procesa durante 30 a 60 segundos, hasta obtener un polvo fino y uniforme.',
+      'Guarda la mezcla en un frasco de vidrio con tapa hermética, en un lugar fresco y seco.',
+      '## ¿Cómo prepararlo?',
+      'Agrega 2 cucharadas colmadas de la mezcla a 206 g de leche bien caliente.',
+      'Mezcla rápidamente para conseguir una bebida cremosa y espumosa.'
+    ],
+    notes: 'La leche en polvo, el chocolate y el café venían en gramos. Lo demás se convirtió de cucharadas y cucharaditas, así que es un estimado: pésalo la primera vez. Azúcar: 4 cucharadas ≈ 50 g. Bicarbonato: 1 cucharadita rasa ≈ 5 g. Leche para servir: 200 ml ≈ 206 g por taza.',
+    check: [
+      '¿El chocolate en polvo es cacao puro o chocolate azucarado? Cambia bastante el dulzor.',
+      'Si usas endulzante en vez de azúcar, los 50 g no aplican: el peso y el dulzor dependen de la marca. ¿Cuál usarías?'
+    ]
+  },
+  {
+    id: 'seed-persian-cola', rev: 1, lang: 'en', title: 'Persian cola', servings: null,
+    items: [
+      { n: 'ice', t: 'as needed' },
+      { n: 'honey', g: 7, tsp: 7 },
+      { n: 'vanilla', g: 1.05, tsp: 4.2 },
+      { n: 'balsamic vinegar', g: 5.3, tsp: 5.3 },
+      { n: 'cinnamon', t: '1 pinch (under 1 g)' },
+      { n: 'lemon juice', g: 5, tsp: 5 },
+      { n: 'orange peel', t: '1 strip' },
+      { n: 'sparkling water', g: 237, tsp: 4.9, sb: 1 }
+    ],
+    steps: [],
+    notes: 'Made in 30 seconds, according to the post.\nConverted from cups and spoons, so the grams are estimates: weigh them the first time. Honey, balsamic vinegar and lemon juice are 1 tsp each, vanilla ¼ tsp, sparkling water 1 cup ≈ 237 g.',
+    check: [
+      'The image only showed the ingredients. Add the steps, or send the rest of the post.',
+      'It looks like 1 glass. Set Servings to 1?'
+    ]
+  },
+  {
     id: 'seed-french-lemon-cake', rev: 1, lang: 'en', title: 'French lemon cake', servings: null,
     items: [
       { n: 'whole lemons', g: 200, pc: [100, 'lemon', 'lemons'] },
